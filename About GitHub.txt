@@ -7,7 +7,7 @@ About GitHub
 -GitHub is used to enhance git and make it easier to manage projects and collaborate.
 
 -Collaborating on GitHub
--VC allows several people to work on the same file. It can happen on GitHub rather than using git on a command line interface.
+-Version Control allows several people to work on the same file. It can happen on GitHub rather than using git on a command line interface.
 -GitHub stores projects in cloud so anyone can access it.
 -Also useful for solo projects.
 
@@ -215,3 +215,4 @@ To make our PR comments visible, 3 options: comment only, submit comments and ap
 
 -It is good practice to delete the compare branch once the PR is complete and merged into the base branch. If we missed out on something, we have the option to restore a branch after it has been deleted.
 - We can also navigate to the PR tab and see all PRs from branches. We can click on closed, select the one we want to restore and click the restore button.
+
