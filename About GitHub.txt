@@ -1,0 +1,217 @@
+About GitHub
+- cloud based hosting service for users to track and upload work (version control) USUALLY CODE-BASED
+- cloud-based means on demand resources over the internet; offers storage, project tracking, open source projects to learn from and collaboration
+
+- Git: version control (track a file through its different states) software used independently from GitHub but GitHub depends on git and can't be used without git.
+
+-GitHub is used to enhance git and make it easier to manage projects and collaborate.
+
+-Collaborating on GitHub
+-VC allows several people to work on the same file. It can happen on GitHub rather than using git on a command line interface.
+-GitHub stores projects in cloud so anyone can access it.
+-Also useful for solo projects.
+
+-GitHub repo: The many files related to a project plus the .git file which store the history/past versions of a file. These form a repository. This repo since it is stored on the internet is also called a remote repo. Git defines a local repo as saved on our computer and a remote repo as saved on the cloud.
+
+
+Setting up a GitHub repo
+-In profile view click dropdown or in repository tab select new repo both take to create new repository page
+- Standard practice for all repos to include a readme file. This acts as a guide for the project. helpful for collaboration, provide details on what the project is about and how it can be used.
+- add the .gitignore file. blocks or ignores specific files from being committed or saved in our repo. can be added in any template ex. Python.
+- select none for the licence to allow for default copyright laws to apply.
+
+Navigating a repo
+- Code section shows the folders and files. About section is the description we added when creating the repo
+-  Issues section are where tasks or problems are tracked and also where we communicate with others.
+- Pull request (PR) tab is a request to make a change to the project; like a suggestion box. It shows suggested changes and compares them to the project's current version. We can decide if we want to accept it.
+
+Creating a README
+- README shows after list of files. It is a markdown file.
+- To edit the readme, click the pencil icon at the top of the readme rendering. this will open the file for editing. The view will show to change the markdown syntax. You can toggle between edit and preview to see if markdown is working as intended.
+- Fundamentals of markdown: Headings by including 1 or several hashtags from 1 - 6 with 1 being the largest. Specific headers like # or ## add a line to the file.
+- Text formatting: ** for bold text at start and end of text and * for italics.
+- Hyperlinks by using [square brackets] for text you want to be clickable and (brackets) for desired URL. renders the link clickable in preview and the main file.
+- Images use similar format to hyperlinks but with ! at the start of the []. the text in the [] is the alternative text which appears in place of an image if it fails to load and is used by screen readers. An image can be dragged and dropped and GitHub will automatically render the code.
+- What should a README include? It needs to be descriptive to allow anyone understand our project, the contents of our repo and how to use it. It is the first file a person will see; like an instruction manual. It is a crucial skill for a data professional to communicate to others.
+- README essentials: Project title, description of the technology used and why, a description of the process used to answer the question and why and a table of contents.
+- What makes a good README? Details of how the project came about and the motivation behind it, any limitations or challenges encountered, a recap of the problem it intends to solve and what its intended use is. Necessary credits or info/data sources.
+
+
+
+Modifying a repo: how to add other files
+- create a file by selecting add file button; enter name of file including file extension.
+- then add the file's contents
+- then save the new file; add a commit message which should be brief but descriptive. there's an optional extended description text box
+- can commit directly into main branch or create a new branch for the commit; this starts a pull request.
+-If we have a file saved locally, we can select add file and choose upload files. Then drag the file we wish to upload. then include the commit message and make a commit.
+
+Creating a new directory
+- Create new file but instead, add directory name followed by a forward slash. You can't create an empty dir.
+- Then make a commit with a commit message.
+
+Modifying an existing file
+- Click on the file to show its contents. Then click on the pencil icon to open the edit and then we can add or remove any content we like. then make a commit with a commit message on the changes made.
+
+Deleting a file
+-To remove the file, we first click on the file and click the bin icon beside the pencil icon to delete the file then we make a commit with a commit message to save the change in the repo.
+
+
+Working with branches
+-Branches are used for concurrent work on different parts of a project. They reduce the risk of conflicting versions of files.
+-Main branch: the first repo we create. In the Code section, we can see which branch we are currently in.
+- To check how many branches in a repo, look at the fork icon with number of branches.
+
+Creating a new branch
+- Click the fork icon with number of branches to create a new branch. It shows a list of all branches.
+- Click New branch button and then input the branch name (this should be the scope of what it will be used for ex. dev, testing,etc)
+- We can choose a branch source which is what GitHub uses to create the new branch.
+- Once done, select create branch.
+
+Switching branches
+- Click the fork icon with branch name
+- select the dropdown arrow
+- select the branch you want to switch to.
+
+-If working on a small solo project,  we can use the main branch exclusively but if collaborating, we can work on different project tasks simultaneously using branches. 
+- This means the main branch holds the final versions of the files. We only incorporate contents from other branches into the main once we are finished and know there are no issues.
+- GitHub offers way to enforce rules for specific branches. It can require a pull request before merging branch. Protects incorrect code being merged into the main branch.
+- We can set a rule requiring for pull requests to be approved before a merge can occur
+- We can add restrictions to who can delete a protected branch.
+
+-To add rules, select settings tab of repo, choose the Branches section, navigate to the branch protection rules section, then click on add rule.
+- add a name for the rule then click require a pull request before merging. This selects require approvals by default then we can set the required number of approvals using the dropdown menu which shows underneath.
+- Lastly, click create to save the new rule.
+
+- Types of repo: Public repo and private repo
+- Public repo: anyone can access the repository.
+- Private repo: used to restrict who can see a repo. Ex of where this can be used; where the dataset we are using has sensitive/ personally identifiable information or code with commercial system.
+
+Creating a private repo
+- click new repo button
+- name the repo
+- change access from public to private
+
+Collaborating in a private repo
+- can choose who can access our private repo by going to the settings tab and selecting the collaborators option in the Access section
+- Collaborators section shows who has access ad how to manage the access where we can add people. 
+
+
+Personal Access Tokens
+- We use git in the terminal to interact with GitHub
+- To interact with a remote repo such as clone, fetch, pull, push, we are prompted for a username and then our personal access token as password.
+- A PAT is an alternative to a password when authentication is required for terminal commands. This has been since Aug 2021.
+- More secure than entering a password
+- Not required when using GitHub, only when interacting with a remote repo via the terminal.
+
+How to crate a PAT
+- Go to account settings
+- Scroll to bottom and click developer settings
+- Click Personal access tokens
+- Click generate new token
+- enter a note which is the name GitHub assigns to our Path
+- set expiration time; by default 30 days
+- Select the scope of the PAT; what it allows us to do.
+- Click generate token and copy your pat before it goes away.
+
+Using PAT
+- Copy pat
+- Do not share pat
+- try again to interact and use pat when prompted for password.
+
+
+Collaborating/Using Other Repos
+Cloning a Repo: similar to copy paste but has a link to the original repo
+- involves creating a copy of a repo in its current state on your local computer and allowing for updates to be sent back and forth.
+- work on files locally and push updates back to repo or pull new updates to our local version using Git.
+- Anyone can clone public repo but access needs to be granted for a private repo.
+
+To clone a repo:
+- Navigate to dropdown menu in the green Code button
+- copy the URL provided
+- Open terminal window where we use Git to perform the clone.
+- Check if we are in correct directory with $ pwd
+- Type in git clone URL; may be prompted to enter username and PAT
+- Press enter to initiate the clone.
+* if the repo we want to clone is empty, follow similar steps but find the link in a blue box called Quick Setup.
+
+
+Forking a repo: Copying a repo without linking back to it. 
+-creates an independent copy of it on GitHub; we can run experiments without the risk of anything reaching the original repo. This feature needs to be allowed by a private repo owner. 
+-after forking, a contributor can make changes to the project and submit through a pull request. In forking, we do not need to be registered as project collaborators.
+
+To fork a repo:
+- Navigate to the Fork button in top right
+- select create a new fork from dropdown
+- if we are part of the org, we can select from various options like selecting the owner, otherwise there should only be one option.
+- default name same as repo name so amend this to tell the difference
+- select a branch we want to fork from; default is to fork from the main branch if there are multiple branches.
+- Create fork; then we can follow the steps to clone it on our local machine.
+
+
+GitHub Issues
+- Communicate through issues
+- issues are messages to track problem fixes, plans, important tasks and communications for a project.
+- Found under the Issues tab
+
+To create a new issue:
+- click Issues tab
+- click New issue button on the right
+- Give issue a title and add details
+- Issue is in markdown format so we can enhance with syntaxes like headings, bold, italics.
+- Click submit new issue.
+
+Assign an issue:
+- when collaborating, we can assign an issue to a specific person
+- Navigate to the assignees section
+- Click the gear icon; here we see a list of all people that have access to the repo
+- Then select the specific person.
+
+- Tagging: We can also tag the specific person within the issue using @ and the person's GitHub handle.
+*assigning clarifies who should be working on a task; tagging is a communication tool to ensure the right people read the message.
+
+- Commenting on an issue: by using the comment feature. a comment box below an open issue where we can add more text using markdown.
+
+-Link to another issue: where issues are related, we can use a #. Click on the hashtag thus creating a link to the issue.
+
+-Quote a previous comment: navigate to the comment, click the 3dots in top right and select quote reply. This converts the comment into a quote in a new comment where we can add a reply. syntax to add a quote >
+
+- Closing an issue: Once everything has been addressed, we close the issue by hitting the Close with comment button. Default is to close as completed indicating that items were successfully addressed. close as not planned is the second option which indicates that a fix was not possible. located in the drop down menu.
+
+
+Pull Requests: how to implement changes
+- PR to notify others about changes we would like to make to a branch within a repo.
+- allows repo owner to check changes before adding to the main branch
+- best practice is to add changes to a separate branch that is not the main branch. aim for main to contain finished work.
+- a successful PR merges two branches
+
+To make a pull request:
+- navigate to Pull requests tab
+- click on New pull request button
+- base branch: the branch we want to add updates to
+- compare branch: the branch that contains our updates
+- check if branches are correct and GitHub lets us know if there are any conflicts.
+- then click create pull request.
+- add info about the changes we want to make. a title; a longer description[optional]
+- assign a PR to a specific user the same way we assign an issue.
+- Lastly, click create pull request.
+
+Reviewing Pull requests
+- Request a review; similar to assigning someone. We click the gear icon in the Reviewer section. This provides a list of everyone that can review a PR for the repo.
+*assignee is responsible for approving the PR, reviewer is responsible for looking at the changes being suggested.
+
+To review a PR:
+-Navigate to pull requests tab in repo
+- click the PR
+- navigate to the Files changed tab and review proposed changes
+- This view shows all changed files and what has been added or removed. Re indicates removal, green indicates addition
+- Click review changes to begin the process.
+
+- We can add comments to specific lines if we have questions or need further clarification. To do this, hover over the line of code and click on the blue square icon with white plus sign. This opens a comment box.
+- We can select all relevant lines before clicking the icon to add a comment.
+To make our PR comments visible, 3 options: comment only, submit comments and approve or submit comments and request additional changes. then submit review.
+- Comments implies feedback or suggestions not required to be incorporated while Request changes implies that comment includes things that need to be incorporated.
+- An alert then reaches the contributor where they can make the requested changes. then resubmit by clicking Re-request review.
+-Then approve the pr and merge by hitting merge pull request followed by confirm merge.
+
+-It is good practice to delete the compare branch once the PR is complete and merged into the base branch. If we missed out on something, we have the option to restore a branch after it has been deleted.
+- We can also navigate to the PR tab and see all PRs from branches. We can click on closed, select the one we want to restore and click the restore button.
